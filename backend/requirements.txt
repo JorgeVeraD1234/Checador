@@ -1,0 +1,16 @@
+Flask
+Flask_Cors
+Flask_JWT_Extended
+Flask_SQLAlchemy
+Flask_Migrate
+python_dotenv
+marshmallow
+marshmallow_sqlalchemy
+Werkzeug
+
+
+
+
+
+
+
