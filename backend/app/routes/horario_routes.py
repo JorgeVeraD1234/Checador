@@ -19,7 +19,7 @@ def update_horario(horario_id):
     horario = cupdate_horario(horario_id, data)
     return horario
 
-@horario_bp.route("/get", methods=["GET"])
+@horario_bp.route("/", methods=["GET"])
 def get_horarios():
     horarios = cget_horarios()
     return horarios
@@ -31,9 +31,9 @@ def get_horario(horario_id):
 
 @horario_bp.route("/delete/<int:horario_id>", methods=["DELETE"])
 def delete_horario(horario_id):
-    horario = cdelete_horario(horario_id)
-    return horario
+    resultado, status = cdelete_horario(horario_id)
 
+    return resultado, status
 
 
 

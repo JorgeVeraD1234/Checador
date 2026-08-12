@@ -1,8 +1,10 @@
 from app.database.db import db
-from app.models.enum import Enum, vacaciones_estado
+from app.models.enum import vacaciones_estado
+from sqlalchemy import Enum
+
 
 class Vacaciones(db.Model):
-    __tablename__ = "vecaciones"
+    __tablename__ = "vacaciones"
 
     id = db.Column(db.Integer, primary_key=True)
     usuario_id = db.Column(db.Integer, db.ForeignKey("usuarios.id"), nullable=False)
